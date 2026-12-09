@@ -1,0 +1,13 @@
+info:
+  namespace: yotasmobs
+
+items:
+  slime:
+    name: Slime Spawn Egg
+    resource:
+      generate: true
+      texture: items/slime_spawn_egg.png
+      material: PAPER
+    behaviours:
+      entity_summoner:
+        entity: yotasmobs:slime

@@ -1,0 +1,10 @@
+{
+	"parent": "yotasmobs:entity/slime/slime",
+	"display": {
+		"head": {
+			"translation": [0, -3.4656, 0],
+			"scale": [1.083, 0.917, 1.083],
+			"rotation": [0, 0, 0]
+		}
+	}
+}

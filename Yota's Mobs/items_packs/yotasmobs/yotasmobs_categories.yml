@@ -1,0 +1,11 @@
+info:
+  namespace: yotasmobs
+categories:
+  yotasmobs:
+    enabled: true
+    skip_if_already: false
+    icon: "yotasmobs:slime_spawn_egg"
+    name: Yotas Mobs
+    permission: ia.menu.yotasmobs
+    items:
+      - "yotasmobs:slime"

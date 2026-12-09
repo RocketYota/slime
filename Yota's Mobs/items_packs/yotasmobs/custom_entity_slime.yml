@@ -1,0 +1,26 @@
+info:
+  namespace: yotasmobs
+entities:
+  slime:
+    model_folder: entity/slime
+    type: SLIME
+    speed:
+      movement: 0.3
+    max_health: 1
+    goals:
+      clear_all: false
+      replace_vanilla: false
+      random_wander_around:
+        enabled: true
+        priority: 1
+        interval: 100
+      attack_near:
+        enabled: true
+        replace_vanilla: true
+        priority: 2  
+        entity: player # makes the slime attack players
+        must_be_angry_at: false
+      melee_attack:
+        enabled: true
+        priority: 1
+        speed_modifier: 2.0
